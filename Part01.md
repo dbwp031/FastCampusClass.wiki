@@ -1,3 +1,4 @@
 # Part01
 ## Chapter04
-### Step3
+### CGI 프로그램과 서블릿
+CGI (Common Gateway Interface)
